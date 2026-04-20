@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+<script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Skills Test</title>
+</head>
+<body>
+    <h1>Absences Tracker</h1>
+
+
+    <label for="month">Select Month</label>
+    <select id="month">
+        <option value="0">Jan</option>
+        <option value="1">Feb</option>
+        <option value="2">Mar</option>
+        <option value="3">Apr</option>
+        <option value="4">May</option>
+        <option value="5">Aug</option>
+        <option value="6">Sep</option>
+        <option value="7">Oct</option>
+        <option value="8">Nov</option>
+        <option value="9">Dec</option>
+    </select>
+
+    
+
+    
+    <label for="absent_num">Number of Absent:</label>
+    <input type="number" id="absent_num" min="0" value="1">
+    
+    <py-script src="main.py"></py-script>
+    <py-config>
+        packages = ["numpy", "matplotlib"]
+    </py-config>
+
+
+    
+    <button py-click="add_absent">Add Absent</button>
+
+     <p id="error" style="color:rgb(18, 50, 213);"></p>
+
+
+
+</body>
+</html>
+    
+</body>
+</html>
